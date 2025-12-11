@@ -18,7 +18,7 @@
     "@xata.io/client": "^0.28.3",
     "dotenv": "^16.0.3",
     "framer-motion": "^10.12.16",
-    "next": "latest",
+    "next": "15.5.8",
     "react": "latest",
     "react-dom": "latest",
     "react-icons": "^4.7.1",
